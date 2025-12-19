@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blade & Bloom | Lawn Care Darwin NT</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f6f8f6;
+      color: #1f2d1f;
+    }
+    header {
+      background: linear-gradient(rgba(20, 80, 20, 0.7), rgba(10, 50, 10, 0.7)), url('https://images.unsplash.com/photo-1598514982845-1f8f3c41f9c4');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+    .services, .pricing, .why-us {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #2f6b2f;
+    }
+    .price {
+      font-size: 2rem;
+      font-weight: bold;
+      margin: 15px 0;
+      color: #2f6b2f;
+    }
+    .cta {
+      background-color: #2f6b2f;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .cta h2 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+    }
+    .cta p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+    .btn {
+      background: white;
+      color: #2f6b2f;
+      padding: 14px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+    }
+    footer {
+      background-color: #1f2d1f;
+      color: white;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Blade & Bloom</h1>
+    <p>Reliable lawn mowing, garden clean-ups, and outdoor care services across Darwin, NT. We keep your yard sharp, clean, and thriving.</p>
+  </header>
+
+  <section>
+    <h2 class="section-title">What We Do</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Lawn Mowing & Edging</h3>
+        <p>Professional mowing with clean edges to keep your lawn neat, healthy, and well-shaped all year round.</p>
+      </div>
+      <div class="card">
+        <h3>Garden & Yard Clean-Ups</h3>
+        <p>We clear overgrown grass, weeds, leaves, and debris to refresh your outdoor space fast and efficiently.</p>
+      </div>
+      <div class="card">
+        <h3>Weeding & Trimming</h3>
+        <p>Detailed weeding and trimming for garden beds, paths, and fence lines to keep everything tidy.</p>
+      </div>
+      <div class="card">
+        <h3>Green Waste Removal</h3>
+        <p>All clippings and green waste removed so you’re left with a clean, stress-free yard.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Why Choose Blade & Bloom</h2>
+    <div class="why-us">
+      <div class="card">
+        <h3>Local Darwin Service</h3>
+        <p>We understand NT conditions and lawns, delivering results that last in the tropical climate.</p>
+      </div>
+      <div class="card">
+        <h3>Reliable & On Time</h3>
+        <p>We show up when we say we will and get the job done properly every time.</p>
+      </div>
+      <div class="card">
+        <h3>Quality Work</h3>
+        <p>Sharp blades, careful work, and attention to detail for the best finish possible.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Our Pricing</h2>
+    <div class="pricing">
+      <div class="card">
+        <h3>Basic Care</h3>
+        <p class="price">From $40</p>
+        <p>Lawn mowing, light edging, and tidy finish. Perfect for small, well-kept lawns.</p>
+      </div>
+      <div class="card">
+        <h3>Standard Care</h3>
+        <p class="price">From $70</p>
+        <p>Mowing, edging, weeding, and full clean-up. Ideal for regular maintenance.</p>
+      </div>
+      <div class="card">
+        <h3>Full Clean-Up</h3>
+        <p class="price">From $120</p>
+        <p>Heavy clean-ups, overgrown lawns, weed removal, trimming, and green waste removal.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>Book Your Lawn Service Today</h2>
+    <p>Check our availability and book a time that works for you. We’ll confirm your booking by email or phone.</p>
+    <p><strong>Email:</strong> malakaiflowers@outlook.com<br><strong>Phone:</strong> 0432 376 830</p>
+    <a href="#booking" class="btn">Check Availability & Book</a>
+  </div>
+
+  <section id="booking">
+    <h2 class="section-title">Online Booking & Availability</h2>
+    <div class="card" style="max-width:700px;margin:auto;">
+      <p>Select a date you’d like your service. Available days are shown below. After submitting, we’ll contact you to confirm.</p>
+      <form>
+        <label><strong>Your Name</strong></label><br>
+        <input type="text" placeholder="Your name" required style="width:100%;padding:10px;margin:8px 0;"><br>
+
+        <label><strong>Email</strong></label><br>
+        <input type="email" placeholder="Your email" required style="width:100%;padding:10px;margin:8px 0;"><br>
+
+        <label><strong>Phone Number</strong></label><br>
+        <input type="tel" placeholder="Your phone number" required style="width:100%;padding:10px;margin:8px 0;"><br>
+
+        <label><strong>Preferred Date</strong></label><br>
+        <input type="date" required style="width:100%;padding:10px;margin:8px 0;"><br>
+
+        <label><strong>Service Needed</strong></label><br>
+        <select style="width:100%;padding:10px;margin:8px 0;">
+          <option>Basic Care</option>
+          <option>Standard Care</option>
+          <option>Full Clean-Up</option>
+        </select><br>
+
+        <button type="submit" class="btn" style="margin-top:15px;">Request Booking</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Blade & Bloom | Lawn Care Services Darwin NT</p>
+  </footer>
+
+</body>
+</html>
